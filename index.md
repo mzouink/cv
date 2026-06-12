@@ -4,9 +4,11 @@ title: "Marwan Zouinkhi's CV"
 author: "Marwan Zouinkhi"
 ---
 
+<div id="intro" markdown="1">
+
 # Marwan Zouinkhi
 
-**ML Software Engineer II @ Howard Hughes Medical Institute - Janelia Research Campus** 
+**Software Engineer II @ Howard Hughes Medical Institute - Janelia Research Campus** 
 
 **Email:** [zouinkhim@janelia.hhmi.org](mailto:zouinkhim@janelia.hhmi.org)  
 **LinkedIn:** [Zouinkhi](https://www.linkedin.com/in/zouinkhi)  
@@ -16,81 +18,91 @@ author: "Marwan Zouinkhi"
 
 ----
 
-I am a Bioinformatician with a strong background in software design, deep learning, and data analysis. I currently focus on large-scale multidimensional bioimage analysis and machine learning. I am passionate about developing scalable and efficient algorithms to solve complex biological problems.
+I am a Machine Learning Software Engineer with a strong background in software design, deep learning, and data analysis. I focus on large-scale multidimensional bioimage analysis, model-serving infrastructure, and cloud-based distributed processing. I am passionate about developing scalable and efficient algorithms and systems to solve complex biological problems.
+
+</div>
 
 ## Education
 
-**PhD Student, Digital Health & Machine Learning**  
-Hasso Plattner Institute – Potsdam University (2019 - Present, Potsdam, Germany)  
-*Guest PhD Student under Prof. Christoph Lippert.*
+### Hasso Plattner Institute – Potsdam University<br>*Potsdam, Germany*
+**PhD Student, Digital Health & Machine Learning**
+*2019 – 2022, not completed*
+- Guest PhD student under Prof. Christoph Lippert (Digital Health – Machine Learning chair).
+- Research on deep learning and machine learning methods applied to biomedical and health data.
+- Advanced training in deep learning, distributed and cloud computing, algorithms, data structures, and systems architecture.
 
-**Dipl.-Ing. Software Engineering**  
-Higher Institute of Applied Science and Technology of Sousse (2011 – 2016, Sousse, Tunisia)  
-*Graduated with Distinction "Good".*
+### Higher Institute of Applied Science and Technology of Sousse<br>*Sousse, Tunisia*
+**Dipl.-Ing. Software Engineering**
+*2011 – 2016*
+- Five-year engineering degree (Diplôme d'Ingénieur): two-year preparatory class in mathematics and physics (algebra, statistics, optics, …) followed by three years of software engineering. Specialized in software design and architecture, algorithms and data structures, databases, distributed systems, and machine learning.
+- Graduated with Distinction "Good".
+- Evaluated as equivalent to a U.S. Master's in Software Engineering.
 
-**Baccalaureate in Computer Science**  
-High school Mohamed Ali El Hamma (2011, Gabes, Tunisia)  
-*Graduated with Distinction "Good".*
+### High school Mohamed Ali<br>*Gabes, Tunisia*
+**Baccalaureate in Computer Science**
+*2011*
+- Major in Computer Science (programming, algorithms, and databases).
+- Graduated with Distinction "Good".
 
 ## Experience
-### Machine Learning Software Engineer II
-**Howard Hughes Medical Institute - Janelia Research Campus**
-*Nov 2023 - Present, Virginia, USA*
-- Developing deep learning models for image segmentation, registration, and classification.
-- Implementing distributed processing pipelines for large-scale image analysis.
-- Working with CellMap Team to generate EM connectomes.
+### Howard Hughes Medical Institute - Janelia Research Campus<br>*Virginia, USA*
+**Software Engineer II**
+*Nov 2023 - Present*
+- **CellMap:** Train 3D segmentation models (3D U-Nets, Transformers, generative models) for cellular/sub-cellular structures in FIB-SEM data.
+- **cellmap-flow:** Built and maintain a plugin-based model-serving and real-time inference platform, used internally and by external labs.
+- **RNA structure prediction:** Develop cost-efficient distributed AWS pipelines for large-scale inference, data generation, and MSA processing.
+- Lead co-author of **DaCapo**, a modular deep-learning framework for scalable 3D image segmentation.
 
-### Scientific Computing Associate II  
-**Howard Hughes Medical Institute - Janelia Research Campus**
-*Nov 2021 - Nov 2023, Virginia, USA*
+**Scientific Computing Associate II**
+*Nov 2021 - Nov 2023*
 
 - Automatizing EM/LM data registration pipelines.
 - Extending BigDataViewer functionalities: remote data access, video production, shareable instances.
 - AWS distribution of BigStitcher for large-scale image reconstruction and fusion.
 
-### Visiting Researcher
-**Centre for Genomic Regulation**
-*Sept 2019 – Oct 2019, Barcelona, Spain*
+### Centre for Genomic Regulation<br>*Barcelona, Spain*
+**Visiting Researcher**
+*Sept 2019 – Oct 2019*
 - Developed a deep learning model for neurons detection and classification based on developmental stages using confocal microscopy images.
 - Developed an interactive annotation tool for training data.
 
-### Researcher  
-**Berlin Institute for Medical Systems Biology**  
-*Oct 2017 – Oct 2021, Berlin, Germany*
+### Berlin Institute for Medical Systems Biology<br>*Berlin, Germany*
+**Graduate Researcher** — Dr. Stephan Preibisch's Group  
+*Oct 2017 – Oct 2021*
 
 - Scalable image reconstruction and segmentation of large cleared light-sheet microscopy datasets.
 - Developed computer vision pipelines for early neuronal development and neurogenesis (detection, segmentation, classification of neurons).
 - Extended smFISH spot detection algorithm to process terabyte-sized data on AWS.
 - Part of Marie Curie Innovative Training Network (ITN) funded by the European Union.
 
-### Mobile Developer  
-**Proxym Group**  
-*Feb 2017 – Aug 2017, Sousse, Tunisia*
+### Proxym Group<br>*Sousse, Tunisia*
+**Mobile Developer**  
+*Feb 2017 – Aug 2017*
 
 - Maintained and enhanced four iOS client applications (new features, bug fixes).
 
-### Software Engineer  
-**MedFood s.a.**  
-*Aug 2016 - Oct 2016, Bizerte, Tunisia*
+### MedFood s.a.<br>*Bizerte, Tunisia*
+**Software Engineer**  
+*Aug 2016 - Oct 2016*
 
 - Migrated a food factory ERP from desktop to web (Compiere 2.7 to ADempiere 3.8).
 
-### Co-founder & CTO  
-**OMNIA Indoor Advertising Solutions**  
-*2015 - 2016, Sousse, Tunisia*
+### OMNIA Indoor Advertising Solutions<br>*Sousse, Tunisia*
+**Co-founder & CTO**  
+*2015 - 2016*
 
 - Managed entire product lifecycle: design, development, testing, maintenance.
 - Maintained cloud server, mobile monitoring application, and embedded boxes.
 
-### Volunteer Co-teaching Intern
-**AIESEC Italia**  
-*Feb 2016 – Mar 2016, Padua, Italy*
+### AIESEC Italia<br>*Padua, Italy*
+**Volunteer Co-teaching Intern**  
+*Feb 2016 – Mar 2016*
 
 - Encouraged high school students to practice English, bridging generational communication gaps.
 
-### iOS Intern  
-**Smartech**  
-*Aug 2015 – Sep 2015, Tunis, Tunisia*
+### Smartech<br>*Tunis, Tunisia*
+**Software Engineering Intern**  
+*Aug 2015 – Sep 2015*
 
 - Developed iOS application for remote access to IBM Maximo platform.
 
@@ -108,10 +120,11 @@ W. Patton*, J. L. Rhoades*, M. Zouinkhi^, …, V. Weigel, J. Funke.
 
 ## Skills
 - **Generative Models:** GANs, VAEs, Flow-based models
-- **3D Image segmentation models:** U-Net, V-Net, 3D U-Net
-- **Machine Learning:**  PyTorch, Scikit-learn, Gunpowder
-- **Development Languages:** Java (8, 11), Python, Kotlin  
-- **Image Processing:** ImgLib2, Scijava, OpenCV  
+- **3D Image segmentation models:** U-Net, 3D U-Net, V-Net, Transformers
+- **Machine Learning:**  PyTorch, GPU Programming, Scikit-learn, Gunpowder, DaCapo
+- **Model Serving:** cellmap-flow, real-time inference APIs, plugin-based architectures
+- **Development Languages:** Python, Java (8, 11), Kotlin  
+- **Image Processing:** Fiji, ImgLib2, Scijava, OpenCV  
 - **Data Formats:** BioFormats, N5, TileDb, Zarr  
 - **Software Design:** UML, Design Patterns, Microservices Architectures  
 - **Data Analysis:** Numpy, Pandas, SQL, Jupyter  
@@ -120,7 +133,7 @@ W. Patton*, J. L. Rhoades*, M. Zouinkhi^, …, V. Weigel, J. Funke.
 - **Multi-view Image Reconstruction & Fusion:** BigStitcher, Elastix  
 - **Big Data Image Visualization:** BigDataViewer, Neuroglancer  
 - **IDE & Dev Tools:** Eclipse, IntelliJ, Git, Maven  
-- **Cluster Processing:** Bash/Shell Scripting, SGE Cluster  
+- **Cluster Processing:** Bash/Shell Scripting, HPC Cluster, SGE Cluster  
 - **Languages:** English, French, Arabic, German (beginner)
 
 ## Certifications
@@ -142,9 +155,3 @@ With OMNIA startup:
 Hackathons:  
 - **1st Prize - Devathon ISSATSo** – GoGreen (Mobile application)  
 - **2nd Prize - CityHack'15 Tunisia** – SANADO (Gamification platform for autistic children)
-
-## Extra-curricular Activities
-
-- Skydiving
-- Motorcycling
-- Traveling
