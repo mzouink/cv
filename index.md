@@ -8,13 +8,11 @@ author: "Marwan Zouinkhi"
 
 # Marwan Zouinkhi
 
-**Software Engineer II @ Howard Hughes Medical Institute - Janelia Research Campus** 
+**Software Engineer III @ Howard Hughes Medical Institute - Janelia Research Campus** 
 
 **Email:** [zouinkhim@janelia.hhmi.org](mailto:zouinkhim@janelia.hhmi.org)  
-**LinkedIn:** [Zouinkhi](https://www.linkedin.com/in/zouinkhi)  
-**GitHub:** [mzouink](https://github.com/mzouink)  
-**Location:** Ashburn, VA, USA  
-**Phone:** (+1) 571 426 6042
+**LinkedIn:** [Zouinkhi](https://www.linkedin.com/in/zouinkhi) &nbsp;&nbsp;&nbsp;&nbsp; **GitHub:** [mzouink](https://github.com/mzouink)  
+**Location:** Ashburn, VA, USA &nbsp;&nbsp;&nbsp;&nbsp; **Phone:** (+1) 571 426 6042
 
 ----
 
@@ -46,8 +44,13 @@ I am a Machine Learning Software Engineer with a strong background in software d
 
 ## Experience
 ### Howard Hughes Medical Institute - Janelia Research Campus<br>*Virginia, USA*
+**Software Engineer III**
+*Sep 2026 - Present*
+- **Image segmentation:** Solve multiple sub-structure image segmentation projects across different tissue types.
+- **RNA structure prediction (Nucleo):** Developed and trained Nucleo, an agentic RNA structure prediction model. Architecture: an AF3-style diffusion model for RNA co-folding with key design decisions tailored to RNA, plus new conditioning modules that enable human experts and AI agents to condition Nucleo.
+
 **Software Engineer II**
-*Nov 2023 - Present*
+*Nov 2023 - Sep 2026*
 - **CellMap:** Train 3D segmentation models (3D U-Nets, Transformers, generative models) for cellular/sub-cellular structures in FIB-SEM data.
 - **cellmap-flow:** Built and maintain a plugin-based model-serving and real-time inference platform, used internally and by external labs.
 - **RNA structure prediction:** Develop cost-efficient distributed AWS pipelines for large-scale inference, data generation, and MSA processing.
@@ -79,7 +82,9 @@ I am a Machine Learning Software Engineer with a strong background in software d
 **Mobile Developer**  
 *Feb 2017 – Aug 2017*
 
-- Maintained and enhanced four iOS client applications (new features, bug fixes).
+- Maintained and enhanced four iOS client applications across multiple release cycles, delivering new features and resolving bugs.
+- Implemented UI components and integrated REST APIs and backend services.
+- Improved application stability and performance, and supported App Store releases.
 
 ### MedFood s.a.<br>*Bizerte, Tunisia*
 **Software Engineer**  
